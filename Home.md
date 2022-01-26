@@ -1,0 +1,2 @@
+Welcome to the AitorCompanyEDE wiki!
+ Es tracta d'un programa codificat sense fils. Cada cop que l'executem, l'únic que podem fer amb ell és mirar el rebot de la bola fins al final. Posats a no poder, no podem ni interrompre el moviment de la pilota fins que no s'acabi el cicle que l'anima
